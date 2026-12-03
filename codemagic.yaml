@@ -15,5 +15,4 @@ workflows:
           fi
       - name: Compilar iOS
         script: flutter build ios --release --no-codesign
-        artifacts:
-      - build/ios/iphoneos/*.app
+      - artifacts: build/ios/iphoneos/*.app
