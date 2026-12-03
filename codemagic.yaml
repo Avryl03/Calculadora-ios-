@@ -10,10 +10,10 @@ workflows:
         script: flutter pub get
       - name: Crear carpeta iOS si no existe
         script: |
-          if [ ! -d "ios" ]; then
+          if [!-d"ios"];then
             flutter create --platforms=ios .
           fi
       - name: Compilar iOS
         script: flutter build ios --release --no-codesign
-    artifacts:
+        artifacts:
       - build/ios/iphoneos/*.app
